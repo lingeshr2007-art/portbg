@@ -1,5 +1,6 @@
 import React from "react";
 import CardComponent from "./CardComponent";
+import FadeIn from "../FadeIn";
 
 const Projects = () => {
   const projects = [
@@ -27,20 +28,23 @@ const Projects = () => {
   ];
 
   return (
-    <section className="py-12 bg-black" id="projects">
-      <h2 className="text-4xl text-white font-extrabold text-center mb-12 underline decoration-blue-500">
-        Projects
-      </h2>
+    <section className="py-12 bg-transparent" id="projects">
+      <FadeIn>
+        <h2 className="text-4xl text-white font-extrabold text-center mb-12 underline decoration-blue-500">
+          Projects
+        </h2>
+      </FadeIn>
       <div className="container mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-4">
         {projects.map((project, index) => (
-          <CardComponent
-            key={index}
-            imageUrl={project.imageUrl}
-            githubLink={project.githubLink}
-            liveLink={project.liveLink}
-            projectName={project.projectName}
-            projectDesc={project.projectDesc}
-          />
+          <FadeIn key={index} delay={index * 0.2} direction="up">
+            <CardComponent
+              imageUrl={project.imageUrl}
+              githubLink={project.githubLink}
+              liveLink={project.liveLink}
+              projectName={project.projectName}
+              projectDesc={project.projectDesc}
+            />
+          </FadeIn>
         ))}
       </div>
     </section>

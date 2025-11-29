@@ -8,7 +8,7 @@ const Navbar = () => {
   return (
     <nav className="bg-black text-white px-6 shadow-lg">
       <div className="flex justify-between items-center h-20">
-  
+
         <div className="flex items-center">
           <img
             src={logo}
@@ -19,34 +19,34 @@ const Navbar = () => {
         </div>
 
         <ul className="hidden md:flex flex-1 justify-center space-x-8 text-sm lg:text-base">
-      <li className="hover:text-gray-300 cursor-pointer">
-        <Link to="/">Home</Link>
-      </li>
-      <li className="hover:text-gray-300 cursor-pointer">
-        <Link to="/about-me">About</Link>
-      </li>
-      <li className="hover:text-gray-300 cursor-pointer">
-        <Link to="/projects">Projects</Link>
-      </li>
-      <li className="hover:text-gray-300 cursor-pointer">
-        <Link to="/services">Services</Link>
-      </li>
-      <li className="hover:text-gray-300 cursor-pointer">
-        <Link to="/resume">Resume</Link>
-      </li>
-      <li className="hover:text-gray-300 cursor-pointer">
-        <Link to="/contact">Contact</Link>
-      </li>
-    </ul>
+          <li className="hover:text-green-400 hover:scale-110 hover:shadow-[0_0_10px_#00ff00] transition-all duration-300 cursor-pointer">
+            <Link to="/">Home</Link>
+          </li>
+          <li className="hover:text-green-400 hover:scale-110 hover:shadow-[0_0_10px_#00ff00] transition-all duration-300 cursor-pointer">
+            <Link to="/about-me">About</Link>
+          </li>
+          <li className="hover:text-green-400 hover:scale-110 hover:shadow-[0_0_10px_#00ff00] transition-all duration-300 cursor-pointer">
+            <Link to="/projects">Projects</Link>
+          </li>
+          <li className="hover:text-green-400 hover:scale-110 hover:shadow-[0_0_10px_#00ff00] transition-all duration-300 cursor-pointer">
+            <Link to="/services">Services</Link>
+          </li>
+          <li className="hover:text-green-400 hover:scale-110 hover:shadow-[0_0_10px_#00ff00] transition-all duration-300 cursor-pointer">
+            <Link to="/resume">Resume</Link>
+          </li>
+          <li className="hover:text-green-400 hover:scale-110 hover:shadow-[0_0_10px_#00ff00] transition-all duration-300 cursor-pointer">
+            <Link to="/contact">Contact</Link>
+          </li>
+        </ul>
 
-       
+
         <div className="hidden md:block">
-          <button className="bg-white text-indigo-500 px-4 py-2 rounded-full shadow-md hover:bg-gray-200 text-sm lg:text-base">
+          <button className="bg-white text-black px-4 py-2 rounded-full shadow-md hover:bg-green-500 hover:text-black hover:scale-105 hover:shadow-[0_0_15px_#00ff00] transition-all duration-300 text-sm lg:text-base font-bold border-2 border-transparent hover:border-black">
             Hire Me
           </button>
         </div>
 
-       
+
         <div
           className="block md:hidden cursor-pointer"
           onClick={() => setMenuOpen(!menuOpen)}
@@ -68,7 +68,7 @@ const Navbar = () => {
         </div>
       </div>
 
-     
+
       {menuOpen && (
         <div className="md:hidden flex flex-col space-y-4 bg-gray-800 text-white py-6 px-4 rounded-lg shadow-lg">
           <ul>
@@ -110,7 +110,7 @@ const Navbar = () => {
             </li>
           </ul>
 
-          
+
           <button
             className="bg-red-500 text-white px-4 py-2 rounded-full shadow-md hover:bg-red-600"
             onClick={() => setMenuOpen(false)}

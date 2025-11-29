@@ -21,7 +21,7 @@ const educationData = [
 
 const Education = () => {
   return (
-    <div className="bg-black min-h-screen flex flex-col items-center py-8 px-4 md:px-16">
+    <div className="bg-transparent min-h-screen flex flex-col items-center py-8 px-4 md:px-16">
       <h2 className="text-4xl text-white font-extrabold text-center mb-12 underline decoration-blue-500">
         Education
         <hr />

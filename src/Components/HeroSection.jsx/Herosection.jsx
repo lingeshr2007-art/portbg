@@ -69,19 +69,24 @@ const Herosection = () => {
           experiences. Let’s embark on this digital journey together.
         </p>
 
-        <div className="mt-8 flex gap-4">
+        <div className="mt-10 flex gap-6">
           <motion.button
-            whileHover={{ scale: 1.1 }}
+            whileHover={{ scale: 1.05, boxShadow: "0 0 20px rgba(250, 204, 21, 0.5)" }}
+            whileTap={{ scale: 0.95 }}
             onClick={handleDownloadCV}
-            className="px-6 py-3 bg-yellow-400 text-black rounded-full font-semibold hover:bg-yellow-500 transition-all"
+            className="relative px-8 py-4 bg-transparent border-2 border-yellow-400 text-yellow-400 rounded-full font-bold text-lg overflow-hidden group transition-all duration-300"
           >
-            Download CV
+            <span className="absolute inset-0 w-full h-full bg-yellow-400 opacity-0 group-hover:opacity-10 transition-opacity duration-300"></span>
+            <span className="relative z-10">Download CV</span>
           </motion.button>
+
           <motion.button
-            whileHover={{ scale: 1.1 }}
-            className="px-6 py-3 bg-sky-500 text-white rounded-full font-semibold hover:bg-pink-600 transition-all"
+            whileHover={{ scale: 1.05, boxShadow: "0 0 20px rgba(6, 182, 212, 0.5)" }}
+            whileTap={{ scale: 0.95 }}
+            className="relative px-8 py-4 bg-transparent border-2 border-cyan-400 text-cyan-400 rounded-full font-bold text-lg overflow-hidden group transition-all duration-300"
           >
-            <Link to="/contact" className="text-white">
+            <Link to="/contact" className="relative z-10 flex items-center justify-center w-full h-full">
+              <span className="absolute inset-0 w-full h-full bg-cyan-400 opacity-0 group-hover:opacity-10 transition-opacity duration-300"></span>
               Contact Me
             </Link>
           </motion.button>
