@@ -7,8 +7,8 @@ const educationData = [
     id: 1,
     institution: "K.S.R. College of Engineering, Tiruchengode, Tamil Nadu ,India",
     course: "Bachelor of Engineering",
-    startYear: 2024,
-    endYear: 2028,
+    startYear:2024,
+    endYear:2028,
   },
   {
     id: 2,
