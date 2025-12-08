@@ -7,14 +7,14 @@ const Projects = () => {
     {
       imageUrl: "https://slideuplift.com/wp-content/uploads/2020/06/project-portfolio-management.jpg",
       githubLink: "https://lingeshr2007-art.github.io/portfolio/",
-      liveLink: "https://empower-connect.vercel.app/",
+      liveLink: "https://lingeshr2007-art.github.io/portfolio/",
       projectName: "HTML PORTFOLIO",
       projectDesc: "The Personal Portfolio Website is a simple, responsive web application built using HTML, CSS, JavaScript, and React to showcase an individual’s skills, projects, and achievements. It serves as an online resume, providing a clean and user-friendly interface for visitors to learn about the user’s profile. The website is designed to work smoothly on mobile and desktop devices.",
     },
     {
       imageUrl: "https://powerslides.com/wp-content/uploads/2022/04/Project-Portfolio-Template-6.png",
       githubLink: "https://lingeshr2007-art.github.io/react-portfolio/",
-      liveLink: "https://blogging-website-rbdk.onrender.com/",
+      liveLink: "https://portbg.vercel.app",
       projectName: "REACT PORTFOLIO",
       projectDesc: "A modern and responsive personal portfolio website built with React.js to showcase my skills, projects, and contact information. It features clean UI, fast performance, and reusable components for a professional online presence.",
     },
